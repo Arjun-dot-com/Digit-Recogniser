@@ -1,0 +1,50 @@
+# ==========================================
+# Machine Learning / Data Science Exclusions
+# ==========================================
+# Do NOT push raw datasets (MNIST csv or bin files)
+*.csv
+*.tsv
+*.json
+data/
+datasets/
+
+# Do NOT push trained model weights, checkpoints, or pickles
+*.pkl
+*.npy
+*.npz
+*.h5
+*.pth
+*.pt
+models/
+checkpoints/
+
+# ==========================================
+# Environments & Packages
+# ==========================================
+# Local virtual environments
+.venv/
+venv/
+env/
+ENV/
+bin/
+include/
+lib/
+share/
+
+# Python cache files
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================================
+# IDEs and System Files
+# ==========================================
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code and IntelliJ local settings
+.vscode/
+.idea/
+
+# Mac system files
+.DS_Store
